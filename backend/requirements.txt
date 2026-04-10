@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+redis
+python-dotenv
+httpx
+oss2
+sqlalchemy
+pyjwt
+google-genai
+Pillow
